@@ -1,0 +1,9 @@
+Question bank cleanup report
+============================
+Total records: 524
+Exam-ready records: 333
+Prompts cleaned in this pass: 0
+Remaining standalone bullet/dot artifacts in exam-ready prompts: 0
+Correct-answer leakage detected in exam-ready prompts/options: 0
+
+Cleaning rule: only standalone bullet/dot marker lines left behind by PDF option extraction were removed. Normal sentence punctuation was preserved.
